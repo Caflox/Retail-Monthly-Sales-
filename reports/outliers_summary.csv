@@ -1,0 +1,13 @@
+,Z_counts,IQR_counts,max,share%
+Flags_IQR,20.0,20.0,20.0,2.31
+Flags_Z,20.0,20.0,20.0,2.31
+Customers,7.0,17.0,17.0,1.97
+Units,3.0,3.0,3.0,0.35
+Profit,3.0,3.0,3.0,0.35
+Cost,3.0,0.0,3.0,0.35
+Sales,2.0,0.0,2.0,0.23
+UnitPrice,0.0,0.0,0.0,0.0
+Discount,0.0,0.0,0.0,0.0
+Year,0.0,0.0,0.0,0.0
+Month,0.0,0.0,0.0,0.0
+Profit_margin,0.0,0.0,0.0,0.0
